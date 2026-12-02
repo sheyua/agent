@@ -1,0 +1,22 @@
+{
+  "idleCompaction": false,
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Edit(./**)",
+      "Read(~/proj/main/agent/**)",
+      "Edit(~/proj/main/agent/**)",
+      "Read(~/proj/main/estee/**)",
+      "Read(~/proj/main/yas/**)"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "~/proj/main/agent/bin/extract-facts.sh --hook" }] }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "jq -r '\"$\\(.cost.total_cost_usd // 0 | . * 10000 | round / 10000)\"'"
+  }
+}
