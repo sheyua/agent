@@ -12,7 +12,7 @@
   },
   "hooks": {
     "UserPromptSubmit": [
-      { "hooks": [{ "type": "command", "command": "~/proj/main/agent/bin/extract-facts.sh --hook" }] }
+      { "hooks": [{ "type": "command", "command": "./.claude/bin/extract-facts.sh --hook" }] }
     ]
   },
   "statusLine": {
