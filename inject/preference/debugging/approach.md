@@ -1,0 +1,1 @@
+- Do not design a workaround around a file's current absence (for example, a missing ~/.claude/CLAUDE.md). It may appear later, so the workaround will break. For a bare or isolated call, look up the correct documented flag in the API or CLI docs and use it.

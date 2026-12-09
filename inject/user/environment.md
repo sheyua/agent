@@ -1,0 +1,2 @@
+- The user uses the same Linux system for both server deployment and local development, so that execution stays consistent across the two.
+- The user moved the .gitignore file to the agent parent folder level, so it no longer sits in the individual project folder.

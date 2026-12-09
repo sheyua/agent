@@ -1,0 +1,2 @@
+- When editing the user's prompts or scripts, prioritize readability and generic wording over concrete examples tied to a particular dataset or vendor.
+- The user wants everything portable: never hardcode absolute or user-specific paths, and do not hardcode path expansion (such as expanding home directories or user names into literal paths). Derive paths at runtime from the environment or the project root instead. Do not claim the opposite of this preference when describing the user's stance.

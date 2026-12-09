@@ -1,0 +1,5 @@
+- In extract-facts.sh, rename the status value "knowledge" to "inject" in the output schema and in the instructions.
+- In extract-facts.sh, remove the "unsure" status and its question-back flow. Users who want a fact extracted will restate it explicitly.
+- In extract-facts.sh, remove the "question" field from the returned JSON, since no yes/no confirmation is asked.
+- Keep the extract-facts.sh system prompt generic: do not use specific dataset, vendor, or user names (such as ibes or estee) as examples. Use neutral placeholders instead.
+- Keep the extract-facts.sh system prompt readable: clear structure and plain wording, not cluttered text.

@@ -1,0 +1,3 @@
+- The user wants the `sys` value kept as a plain string. Do not build it with `read` or heredoc/EOF constructs. Revert to the earlier simpler behavior when the user asks for it.
+- Keep the knowledge-injection output simple. Do not add an "unclear" category or a "candidates" field. If there is no durable knowledge, or no category clearly fits, return status "none".
+- The user dislikes frequent colons (":") in written text. Avoid using colons as a general connector or label separator. Use periods, commas, or restructured sentences instead.

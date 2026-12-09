@@ -8,6 +8,7 @@
 .idea
 
 # dat and lst files
+.db/
 *.dat
 *.lst
 *.npy
